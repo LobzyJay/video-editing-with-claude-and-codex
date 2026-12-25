@@ -38,6 +38,10 @@ Check what is connected before choosing. If no MCP is connected, the file route 
 - **You can't hear or fully see.** Say what you measured and ask the editor for one listen with sound on and one full watch.
 - **Final renders and paid generations wait for a yes.** Long renders, credit-spending AI tools and anything that sends a file to a client are the editor's call.
 
+## Why things look or sound wrong
+
+Codecs, colour tags, ranges, frame rates, scaling, compression and loudness explained, so the fix targets the cause: `references/under-the-hood.md`.
+
 ## Review notes
 
 Turn feedback into a numbered fix list: timecode, what's wrong, the fix, status. Read all notes before changing anything, group fixes by stage (a colour note doesn't need a re-cut), and say which notes conflict. Format: `FIX: [timecode] | [problem] | [fix]`.

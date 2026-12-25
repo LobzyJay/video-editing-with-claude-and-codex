@@ -20,7 +20,7 @@ Lay clips
 
 ## Auto captions
 
-Text > Auto captions (in some versions: Captions > Auto captions), choose the spoken language, Generate. Then proofread every line against the script. To use a proofread file instead: Text > Local captions > Import, pick the `.srt`.
+Text or Captions > Auto captions (per CapCut's desktop tutorial), choose the spoken language, Generate. Then proofread every line against the script. To use a proofread file instead, import the `.srt` through Captions.
 
 Style once, then apply to all: select one caption, set font, size, outline, position inside the safe area, and turn on the option that applies the style to every caption.
 

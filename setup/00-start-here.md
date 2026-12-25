@@ -28,7 +28,7 @@ On GitHub, open this repo, click the green **Code** button, then **Download ZIP*
    bash tools/package-skills.sh
    ```
    On Windows, open the `skills` folder, right-click each skill folder and choose **Compress to ZIP file**.
-2. In Claude, open **Settings**, then **Capabilities** (called **Skills** in some versions), and upload each ZIP from the `dist` folder. Upload all six; they point at each other.
+2. In Claude, open **Settings**, then **Capabilities** (called **Skills** in some versions), and upload each ZIP from the `dist` folder. Upload all seven; they point at each other.
 
 ### Claude Code
 

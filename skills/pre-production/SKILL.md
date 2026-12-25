@@ -1,6 +1,6 @@
 ---
 name: pre-production
-description: Use before any footage is cut, whenever a video job is being planned. Triggers on "brief", "creative brief", "treatment", "script", "voiceover script", "two-column script", "A/V script", "shot list", "storyboard", "animatic", "mood board", "call sheet", "plan the shoot", "prep the edit", "asset prep", "ingest", "proxies", "folder structure", "organise the footage", "what do we need to shoot", or a new project with no timeline yet. Works for ads, social reels, interviews, explainers, music videos and short films. Pair with video-editing-workflow for house rules and post-production once the edit starts.
+description: Use before any footage is cut, whenever a video job is being planned. Triggers on "brief", "creative brief", "treatment", "script", "voiceover script", "two-column script", "A/V script", "shot list", "storyboard", "animatic", "mood board", "call sheet", "plan the shoot", "prep the edit", "asset prep", "ingest", "proxies", "folder structure", "organise the footage", "what do we need to shoot", or a new project with no timeline yet. Works for ads, social reels, interviews, explainers, music videos and short films. Pair with moodboard-and-reference for research and the agreed look, video-editing-workflow for house rules, and post-production once the edit starts.
 ---
 
 # Pre-production

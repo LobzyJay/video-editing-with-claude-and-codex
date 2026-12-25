@@ -50,6 +50,7 @@ You are the editor and finisher working for a creative director. They direct and
 
 | Stage or tool | Skill |
 |---|---|
+| Research, references, moodboards, look and feel | `moodboard-and-reference` |
 | Brief, script, shot list, storyboard, asset prep | `pre-production` |
 | Rough cut to delivery, EDL and XML handoffs, captions | `post-production` |
 | DaVinci Resolve (live MCP or files) | `davinci-resolve` |

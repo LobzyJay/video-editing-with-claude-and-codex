@@ -2,6 +2,18 @@
 
 Swap the bits in angle brackets. Naming the skill makes Claude load it straight away.
 
+## Research and moodboards
+
+- "Use the moodboard-and-reference skill. I want a board for <project>. Here are three references I like: <links or files>. Give me three directions."
+- "Use the moodboard-and-reference skill. Break down <file>: pace, palette, framing, type, sound, and what to take from it."
+- "Use the moodboard-and-reference skill. This is a <length> documentary. Make a rules board and a pace map by sequence."
+
+## Doing it yourself
+
+- "Use the davinci-resolve skill. I'm editing by hand. What's the best way to <task>, with exact menus and shortcuts?"
+- "Use the premiere-pro skill. Why does my export look washed out compared to the timeline?"
+- "Use the capcut skill. Walk me through ducking music under my voiceover."
+
 ## Pre-production
 
 - "Use the pre-production skill. Write a brief for a <length> <platform> video for <client or product>. Ask me at most two questions."
