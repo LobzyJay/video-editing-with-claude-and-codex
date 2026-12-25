@@ -96,6 +96,7 @@ Export mode (Ctrl/Cmd M): pick a preset (Match Source - High Bitrate is a good s
 
 - UXP is Adobe's current plugin system for Premiere (arrived in version 25.6). Docs: https://developer.adobe.com/premiere-pro/uxp/
 - CEP and ExtendScript are the older system; still working in version 26, but Adobe is moving to UXP.
+- From Adobe's UXP reference (its docs repo, updated 15 Dec 2026): changes to a project are made inside `project.executeTransaction(...)`, which groups them into one undoable step, and `project.lockedAccess(...)` holds the project still while a script reads it. Both arrived in 25.6. This is why a well-built plugin's changes undo in one go, and why a sequence's tracks must be planned when it's made (there is no add-track action).
 
 ## Official documents
 

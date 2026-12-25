@@ -20,7 +20,7 @@ Seven skills:
 - **`premiere-pro`**: drives Premiere live through a community bridge, hands you files Premiere imports, or coaches you through doing it yourself.
 - **`capcut`**: honest about CapCut's limits. Edits drafts through a community tool, makes you a handoff pack, or coaches you through doing it yourself.
 
-Each app skill has an in-depth hand-editing guide (shortcuts, colour pipeline, speed and stabilising, performance, export), written from the official manuals, which are linked in [MANUALS.md](MANUALS.md). A shared under-the-hood guide explains codecs, colour tags, frame rates and loudness, so fixes go after the cause.
+Each app skill has an in-depth hand-editing guide (shortcuts, colour pipeline, speed and stabilising, performance, export), written from the official manuals, which are linked in [MANUALS.md](MANUALS.md). Each also has a quick start for someone opening the app for the first time, and [LEARNING.md](LEARNING.md) lists official training, open-source docs and community tips (marked as community, with conflicts flagged). A shared under-the-hood guide explains codecs, colour tags, frame rates and loudness, so fixes go after the cause.
 
 Plus templates (brief, script, shot list, timing table, reference log, look and feel, review notes, delivery note), two tested tools (timing table to EDL, and a reference breakdown that measures cuts, pace and palette), and copy-paste prompts in [PROMPTS.md](PROMPTS.md).
 
@@ -66,6 +66,7 @@ setup/             plain-language setup guides
 CONNECTIONS.md     what each editing-app connection can and can't do
 PROMPTS.md         copy-paste prompts
 MANUALS.md         links to the official manuals and help for each app
+LEARNING.md        quick starts and where to learn each tool
 AGENTS.md          instructions for Codex
 tools/             package-skills.sh (zips skills for Claude Desktop)
 STYLE.md           writing rules for anyone editing the skills

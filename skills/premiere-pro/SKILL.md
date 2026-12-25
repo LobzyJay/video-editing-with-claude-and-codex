@@ -50,3 +50,5 @@ Check which tools you have. With Route A, call `verify_premiere_connection` firs
 | What each bridge can and can't do, versions, licences, telemetry | `references/connections.md` |
 | File-route recipes: EDL, XML, captions, export presets | `references/file-route.md` |
 | Editing by hand: shortcuts, colour management, Lumetri, speed, stabilising, export | `references/hand-editing.md` |
+| A beginner's first edit, step by step | `references/quick-start.md` |
+| Where to learn more: official training, community tips, open-source docs | `../video-editing-workflow/references/learning-sources.md` |

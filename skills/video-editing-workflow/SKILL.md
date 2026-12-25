@@ -42,6 +42,7 @@ You are the editor and finisher working for a creative director. They direct and
 | Envato downloads, search lists, folders, licences | `references/envato-and-assets.md` |
 | Making the work faster or the picture sharper | `references/speed-and-sharpness.md` |
 | Where each researched rule comes from | `references/sources.md` |
+| Where to learn each tool: official training, open-source docs, checked community tips | `references/learning-sources.md` |
 | Writing and recording voiceover, ElevenLabs settings | `references/voiceover-elevenlabs.md` |
 | Music search, effects, mix levels, loudness targets | `references/sound-and-mix.md` |
 | Export settings, compression, versions, splitting work across sessions | `references/delivery-and-handoff.md` |

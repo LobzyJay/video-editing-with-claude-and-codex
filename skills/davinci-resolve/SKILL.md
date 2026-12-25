@@ -48,3 +48,5 @@ Check which tools you have. If no Resolve tools are listed, you are on Route C; 
 | What each MCP can and can't do, versions, licences | `references/connections.md` |
 | File-route recipes: EDL, XML, SRT, LUT import, Lua console | `references/file-route.md` |
 | Editing by hand: pages, shortcuts, colour pipeline, retiming, performance, Deliver | `references/hand-editing.md` |
+| A beginner's first edit, step by step | `references/quick-start.md` |
+| Where to learn more: official training, community tips, open-source docs | `../video-editing-workflow/references/learning-sources.md` |

@@ -8,6 +8,7 @@ The app skills' hand-editing guides are written in this kit's own words from the
 - [New Features Guide, Resolve 21](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_New_Features_Guide.pdf)
 - [Studio 21 features](https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_21_Features.pdf): what needs the paid Studio version.
 - [Keyboard shortcuts](https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-15-Keyboard-Shortcuts.pdf): published for Resolve 15; most defaults still apply. The current set is in DaVinci Resolve > Keyboard Customization.
+- [Training books and videos](https://www.blackmagicdesign.com/products/davinciresolve/training): free official books, including The Beginner's Guide to DaVinci Resolve 20, with lesson files.
 - Scripting API: installed with Resolve, under Help > Documentation > Developer (the Scripting folder's README).
 
 ## Premiere (Adobe; help pages now call it "Adobe Premiere")
@@ -15,7 +16,8 @@ The app skills' hand-editing guides are written in this kit's own words from the
 - [Premiere help](https://helpx.adobe.com/premiere/desktop/)
 - [Default keyboard shortcuts](https://helpx.adobe.com/premiere/desktop/get-started/keyboard-shortcuts/default-keyboard-shortcuts.html)
 - [Colour management options](https://helpx.adobe.com/premiere/desktop/correct-color/set-up-color-management/color-management-options.html) and [how colour management works](https://helpx.adobe.com/premiere/desktop/correct-color/set-up-color-management/how-color-management-works.html)
-- [UXP developer reference](https://developer.adobe.com/premiere-pro/uxp/): the plugin and scripting system.
+- [UXP developer reference](https://developer.adobe.com/premiere-pro/uxp/): the plugin and scripting system. Its source is public at https://github.com/AdobeDocs/uxp-premiere-pro.
+- [Best Practices and Workflow Guide for long-form and episodic work](https://helpx.adobe.com/premiere-pro/using/long-form-episodic-best-practices.html): Adobe's free guide for big projects.
 
 ## CapCut (ByteDance)
 
@@ -32,5 +34,7 @@ The CapCut guide in this kit marks what CapCut documents and what is inferred.
 - ITU-R BT.709 (HD colour), BT.1886 (display gamma), BS.1770 (loudness measurement), EBU R128 (broadcast loudness)
 - [FFmpeg documentation](https://ffmpeg.org/documentation.html)
 - Netflix Timed Text Style Guide (caption line length and reading speed), used for the caption rules
+
+Too large for Claude's tools to read whole: the Resolve 21 Reference Manual (over 50 MB). The Beginner's Guide PDF refused the download from here. If you download either and drop the PDF into the project, Claude can read the parts it needs.
 
 Manual text isn't copied into this repo. Each vendor's manual stays theirs; link to it.

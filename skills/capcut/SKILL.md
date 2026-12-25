@@ -50,3 +50,5 @@ Give the editor one folder:
 | What each draft tool can and can't do, versions, licences | `references/connections.md` |
 | Writing click-by-click steps, export settings, caption styling | `references/manual-steps.md` |
 | Editing by hand: interface, shortcuts, techniques, licensing, Free vs Pro, what's documented | `references/hand-editing.md` |
+| A beginner's first edit, step by step | `references/quick-start.md` |
+| Where to learn more: official training, community tips, open-source docs | `../video-editing-workflow/references/learning-sources.md` |
