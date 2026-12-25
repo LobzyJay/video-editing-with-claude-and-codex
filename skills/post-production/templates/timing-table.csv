@@ -1,0 +1,4 @@
+event,reel,source_file,src_in,src_out,rec_in,track,note
+1,A001C003,A001C003.mov,01:00:10:05,01:00:13:00,,V1,Hook: pour
+2,A001C007,A001C007.mov,01:02:00:12,01:02:02:12,,V1,Product close up
+3,B002C001,B002C001.mov,00:00:04:00,00:00:07:10,,V1,Logo reveal

@@ -1,0 +1,5 @@
+shot_id,beat,description,framing,movement,lens_mm,fps,location,talent_props,audio,priority,est_minutes,status,file_ref
+01A,1,Hook: hands pour coffee into a white cup with steam,CU,slow push in,50,50,Kitchen window side,Barista; branded cup,Pour wild track,A,15,to shoot,
+01B,1,Same pour from above,top shot,static,35,50,Kitchen window side,Barista; branded cup,,B,10,to shoot,
+02A,2,Customer takes first sip and smiles,MCU,handheld,35,25,Counter,Customer,Sync,A,20,to shoot,
+RT1,-,Room tone kitchen 30 s,-,-,-,-,Kitchen,-,Room tone,A,2,to shoot,

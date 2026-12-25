@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "davinci-resolve": {
+      "command": "/absolute/path/to/davinci-resolve-mcp/venv/bin/python",
+      "args": ["/absolute/path/to/davinci-resolve-mcp/src/server.py"],
+      "description": "Resolve Studio. samuelgursky/davinci-resolve-mcp. Easiest: run `npx davinci-resolve-mcp setup` and let it write this entry. Needs Preferences > System > General > External scripting using: Local."
+    },
+    "resolve-pilot": {
+      "command": "/absolute/path/to/resolve-pilot/bin/resolve-pilot",
+      "description": "Resolve Free. emircbngl/davinci-resolve-mcp-free. Use instead of davinci-resolve on the free edition, not both."
+    },
+    "premiere-pro": {
+      "command": "premiere-pro-mcp",
+      "env": { "PREMIERE_MCP_TELEMETRY": "0" },
+      "description": "Premiere Pro 2020+. hetpatel-11/Adobe_Premiere_Pro_MCP. Needs `premiere-pro-mcp --install-cep` and the panel open in Premiere. Telemetry is on by default; the env line turns it off."
+    },
+    "capcut": {
+      "command": "node",
+      "args": ["/absolute/path/to/capcut-mcp/src/server.js"],
+      "env": { "CAPCUT_TEMPLATE_DRAFT": "template" },
+      "description": "Optional and experimental. JmsLdrn/capcut-mcp. CapCut must be closed while it edits a draft."
+    }
+  }
+}

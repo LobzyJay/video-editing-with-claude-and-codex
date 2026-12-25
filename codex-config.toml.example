@@ -1,0 +1,22 @@
+# Codex CLI config for this kit. Merge into ~/.codex/config.toml and fix the paths.
+# Keep only the servers for the apps you use.
+
+# Resolve Studio (samuelgursky/davinci-resolve-mcp). `npx davinci-resolve-mcp setup` can write this for you.
+[mcp_servers.davinci-resolve]
+command = "/absolute/path/to/davinci-resolve-mcp/venv/bin/python"
+args = ["/absolute/path/to/davinci-resolve-mcp/src/server.py"]
+
+# Resolve Free (emircbngl/davinci-resolve-mcp-free). Use instead of the Studio server, not both.
+# [mcp_servers.resolve-pilot]
+# command = "/absolute/path/to/resolve-pilot/bin/resolve-pilot"
+
+# Premiere Pro (hetpatel-11/Adobe_Premiere_Pro_MCP). Needs the CEP panel open in Premiere.
+[mcp_servers.premiere-pro]
+command = "premiere-pro-mcp"
+env = { PREMIERE_MCP_TELEMETRY = "0" }
+
+# CapCut, experimental (JmsLdrn/capcut-mcp). CapCut must be closed while it edits a draft.
+# [mcp_servers.capcut]
+# command = "node"
+# args = ["/absolute/path/to/capcut-mcp/src/server.js"]
+# env = { CAPCUT_TEMPLATE_DRAFT = "template" }
