@@ -21,6 +21,10 @@
 | Envato licence FAQ (broadcast, YouTube, clients) | https://help.elements.envato.com/hc/en-us/articles/360000629346 |
 | AudioJungle music licences | https://audiojungle.net/licenses/music |
 
+**[Crew]** rules are adapted from the Film Crew prompt cards (Motion Design Director, Storyboard Artist, Cinematographer, 3D Motion Designer, Kinetic Type Designer, Film Editor), an independent fan-made set by 4rblaber on X, read on 27 December 2026. They are not Anthropic's prompts. The checks are rewritten in this kit's voice; the cards' sample film and wording are not copied.
+
+Code-built video tools (HyperFrames, Remotion, Motion Canvas, Revideo, Manim, Cinetic Studio, Spark) were checked on 27 December 2026; see `../../code-built-video/references/sources.md`.
+
 Other agent skills looked at for ideas (most only plan or wrap FFmpeg): the HeyGen video-edit skill and the Digital Samba video toolkit on skills.sh. Nothing in them changed these rules.
 
 Auto-Editor's `--margin` usage is from its documentation as generally known; check `auto-editor --help` on the installed version.

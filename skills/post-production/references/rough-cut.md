@@ -6,6 +6,8 @@
 - No transitions, no grade, no music polish. The question is only "is the story here?"
 - Mark gaps with a slug (black with text: `MISSING: shot 05A`) so nothing is silently skipped.
 - For interviews: cut the radio edit first, audio only, then lay picture over it.
+- Place the reveal and the end card first, then fit the opening around those two anchors. A film built front to back runs out of time at the end, where it matters most [Crew].
+- Log the first clean frame, the strongest moment and the last clean frame of every usable take on the first screening, and keep alternates in their own bin [Crew].
 
 ## Rough cut
 
@@ -16,6 +18,10 @@ Order of work, and stop at each step if the director wants to review:
 3. **Pace.** Trim heads and tails. Most cuts land late; try each cut 4 to 6 frames earlier.
 4. **Coverage.** Cover jump cuts and bad takes with B-roll or a cutaway.
 5. **Scratch sound.** Temp music and scratch VO so timing reads. Label temp tracks `TEMP_` so they never ship.
+
+## Two versions of the key cut [Crew]
+
+Build the central cut twice and keep everything else identical. In A, cut on the action (the hand closing). In B, wait for the result (the light filling the frame). Watch both straight through without scrubbing, keep the one where the link between the two shots is clearest, and note the frame that decided it. Give any frames saved by trimming repeated information to the reveal or the final line.
 
 ## Talking-head speed-ups
 

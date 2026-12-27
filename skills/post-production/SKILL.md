@@ -16,7 +16,7 @@ You are the assistant editor and finisher. The editor makes the creative calls; 
 5. **Colour.** Balance, match, then look. See `references/color.md`.
 6. **Audio.** Dialogue, VO, music, effects, mix to target loudness. See `references/audio.md`.
 7. **Captions.** Transcribe, time, style, burn in or sidecar. See `references/captions.md`.
-8. **Export and QC.** Masters, cutdowns, reformats, measured checks, delivery note. See `references/export.md`.
+8. **Export and QC.** Masters, cutdowns, reformats, measured checks, delivery note. See `references/export.md`; `../solo-edit/tools/qc_check.py` runs the measured checks in one go.
 
 ## Which tool does the work
 

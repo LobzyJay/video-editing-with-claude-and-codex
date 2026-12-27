@@ -1,13 +1,13 @@
 # GFX, titles and motion graphics
 
-Marks: **[Ade]** from Ade's own jobs. **[Research]** from `sources.md`. For motion principles and Blender or After Effects work, use the skills in Ade's motion design repo (`motion-design`, `blender-motion`, `aftereffects-motion`).
+Marks: **[Ade]** from Ade's own jobs. **[Research]** from `sources.md`. **[Crew]** adapted from the Film Crew prompt cards (see `sources.md`). For motion principles and Blender or After Effects work, use the skills in Ade's motion design repo (`motion-design`, `blender-motion`, `aftereffects-motion`).
 
 ## Pick the tool
 
 | Job | Tool |
 |---|---|
 | Simple titles, lower thirds, subtitles | Pillow or ASS subtitles rendered at full resolution, composited in one ffmpeg graph |
-| Animated type, counters, data, UI | Remotion (React), with the official Remotion agent skills installed [Research] |
+| Animated type, counters, data, UI, whole reels and launch films from code | HyperFrames (HTML, no build step, Apache 2.0) or Remotion (React; check its company licence). See the `code-built-video` skill [Research] |
 | Real 3D: buildings, camera fly-throughs, line drawings growing into solids | Blender (bpy), rendered locally or on a render service once the director says go |
 | After Effects projects the director already has | AE via MCP or JSX, from the motion design repo |
 
@@ -28,6 +28,21 @@ Remotion skills install with `npx skills add remotion-dev/skills`; they work for
 - Check the font has every glyph you need (currency signs, accents) before rendering. A missing glyph renders as an empty box.
 - Made-up channel names, mastheads and logos must not copy a real network, paper or brand.
 - Luxury touch on a logo: a faint line or gradient sweep, never obvious.
+
+## Type checks before any title ships [Crew]
+
+- Read the underlying footage first: the darkest, brightest and busiest frames under the proposed title, before designing a single keyframe.
+- Make three key stills with the same copy and different placement and line breaks. Keep the one that leaves the subject visible.
+- Find the longest approved line and test it at the smallest viewing size.
+- Check every descender (g, j, p, q, y) and the final punctuation for clipping by a mask, the frame edge or the safe zone, on the hold and on every frame of the reveal.
+- Compare the final text character by character with the approved copy: apostrophes, punctuation, capitals, line wrapping.
+- View at 360 px wide. Check the letter edges after compression and against the brightest moving patch behind the type.
+- Confirm the font actually loaded: compare letter shapes and the measured width with the approved still.
+- Recompose for each aspect ratio and recheck every line break after each resize.
+- If a highlight crosses a word, move the text or darken a small area behind it. If the line still reads poorly, shorten the entrance and extend the hold. Ask before rewriting copy.
+- Hold the end line long enough to read twice, and keep the last frame clean.
+- Where accessibility matters, make a reduced-motion version: a short opacity fade into the same final layout.
+- An alpha deliverable says whether its colour is straight or premultiplied.
 
 ## Motion [Ade]
 

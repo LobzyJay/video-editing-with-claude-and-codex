@@ -30,6 +30,19 @@ Swap the bits in angle brackets. Naming the skill makes Claude load it straight 
 - "Use the post-production skill. Transcribe <file>, make captions that follow the 42-character rule, and give me an SRT."
 - "Use the post-production skill. QC <file>: length, size, frame rate, loudness, and write the delivery note."
 
+## Solo: Claude does the whole job
+
+- "Use the solo-edit skill. Make a <length> <platform> reel from the clips in <folder>. Brief: <one line>. End line: \"<exact copy>\". Ask me at most two questions, log every creative call, and check your own export before you show me."
+- "Use the solo-edit skill. QC <file> against <length> s, <fps> fps, <size>, -14 LUFS, and tell me what fails and what you looked at."
+- "Use the solo-edit skill. Find the beats in <music file> at <fps> fps and move the cuts in the timing table to the nearest beat without breaking any sync word."
+- "Use the solo-edit skill. Transcribe the export back and check every scripted line is there, in order and in sync."
+
+## Built in code
+
+- "Use the code-built-video skill. Build a <length> end card in HyperFrames at 1080x1920 with this copy: \"<copy>\". Show me the first, middle and last frame as stills before rendering."
+- "Use the code-built-video skill. Turn <website or Figma link> into a <length> launch film, in 9:16, 4:5 and 16:9 from one source."
+- "Use the code-built-video skill. Animate this chart from <data file> for a <length> explainer."
+
 ## In your editing app
 
 - "Use the davinci-resolve skill. List my timelines, duplicate the current one, and add markers for these notes: <notes>."

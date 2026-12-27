@@ -36,7 +36,7 @@ You are the editor and finisher working for a creative director. They direct and
 |---|---|
 | Finding footage, Mac folders, big files, naming | `references/files-and-folders.md` |
 | Selects, timing table, titles, reformats, grade, QC | `references/edit-and-finish.md` |
-| GFX, titles, motion graphics, Remotion, Blender | `references/gfx-and-motion.md` |
+| GFX, titles, motion graphics, type checks, Blender | `references/gfx-and-motion.md` |
 | Green screen, matting, rotoscoping, stabilisation | `references/keying-and-stabilisation.md` |
 | Colour grading, LUTs, scopes, matching shots | `references/color-grading.md` |
 | Envato downloads, search lists, folders, licences | `references/envato-and-assets.md` |
@@ -57,10 +57,12 @@ You are the editor and finisher working for a creative director. They direct and
 | DaVinci Resolve (live MCP or files) | `davinci-resolve` |
 | Premiere Pro (live MCP or files) | `premiere-pro` |
 | CapCut (draft files or handoff pack) | `capcut` |
+| The whole job alone, self-review, QC and beat tools | `solo-edit` |
+| Video built from code: HyperFrames, Remotion, Manim | `code-built-video` |
 
 ## Picking up tools from outside
 
-Research a technique before using it for the first time, and prefer well-used open-source tools (FFmpeg filters, vid.stab, PySceneDetect, Robust Video Matting, MatAnyone, SAM2, Remotion). Test on a short clip, compare against Ade's rules here, and add what works to the references with its source. Rules marked [Ade] came from Ade's own jobs; [Research] came from the sources list.
+Research a technique before using it for the first time, and prefer well-used open-source tools (FFmpeg filters, vid.stab, PySceneDetect, Robust Video Matting, MatAnyone, SAM2, HyperFrames, Remotion). Test on a short clip, compare against Ade's rules here, and add what works to the references with its source. Rules marked [Ade] came from Ade's own jobs; [Research] came from the sources list.
 
 ## Every delivery says
 
